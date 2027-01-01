@@ -1,0 +1,6 @@
+{
+  "name": "Vexor Aim",
+  "description": "Clean, ad-free floating crosshair and touch-marker overlay tool with quick launch for Free Fire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
